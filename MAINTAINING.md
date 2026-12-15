@@ -39,7 +39,9 @@ Every user's notes live **only on their phone**. Nearly every rule below protect
 5. **Publish** (in this repo, on GitHub):
    - Rename the file to exactly `AfterWord.apk`.
    - Releases → **Draft a new release** → tag `v1.0.0` → attach `AfterWord.apk` → **Publish**.
-6. **Record the version code.** Run `npx eas-cli@latest build:version:get -p android`, then set `latestVersionCode` in `app-config.json` to that number. It matches every install, so nobody is prompted. Commit and push.
+6. **Record the version code.** Set `latestVersionCode` in `app-config.json` to the **published APK's** version code, then commit and push. It matches every install, so nobody is prompted.
+   - Find it on that build's page on expo.dev, or with `npx eas-cli@latest build:list --platform android --limit 3`.
+   - `build:version:get` shows the newest number EAS handed out. A failed build also takes a number, so that can be higher than the published APK's, and every user would be told to update.
 7. **Share the link:** `https://github.com/SaiSumakar/afterword-releases/releases/latest/download/AfterWord.apk`
    Tell people to allow "Install unknown apps", and to tap "Install anyway" if Play Protect warns.
 
@@ -113,7 +115,7 @@ A rollback restores code, **not data**. See §5.
 5. **Publish:** a new GitHub release, tag `v1.1.0`, asset named exactly `AfterWord.apk`.
 6. **Tell installed apps:**
    - In this repo's `app-config.json`, set `latestVersion` to `"1.1.0"`.
-   - Set `latestVersionCode` to the new code (`build:version:get`). Commit and push.
+   - Set `latestVersionCode` to the new APK's version code, from its build page (not `build:version:get`; see §1 step 6). Commit and push.
    - Within about 5 minutes, every older install shows the "new version available" dialog once, asking users to export a backup first. A row stays in Settings until they update.
 7. **After this, over-the-air updates only reach the new APK** (new fingerprint). Users who haven't updated stay on their old version until they install it.
 
