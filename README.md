@@ -1,0 +1,40 @@
+# AfterWord
+
+A reading companion: capture a thought from a book in seconds, find it again in seconds.
+Everything stays on your phone. No account, no server.
+
+## Download (Android)
+
+**[Download the latest AfterWord.apk](https://github.com/SaiSumakar/afterword-releases/releases/latest/download/AfterWord.apk)**
+
+1. Open the link on your Android phone and download the file.
+2. Open it. If Android asks, allow your browser to "Install unknown apps".
+3. If Play Protect warns about an unknown developer, choose **Install anyway**.
+
+Updating: install the new APK over the old one. Your notes are kept. Exporting a backup first
+(Settings → Export backup) is still a good idea.
+
+## Feedback
+
+In the app: Settings → Send feedback.
+
+---
+
+## For the maintainer
+
+`app-config.json` is read by every installed app. Changes reach users within about 5 minutes, with
+no app update needed.
+
+| Field | What it does |
+|---|---|
+| `feedbackEmail` | Where "Send feedback" emails go. |
+| `latestVersion` | Shown in the "new version available" prompt, e.g. `"1.1.0"`. |
+| `latestVersionCode` | The new APK's version code (EAS build page, or `npx eas-cli@latest build:version:get -p android`). Apps with a lower code are prompted to update. `0` prompts nobody. |
+| `downloadUrl` | Where "Download" goes. Point it at the Play Store page after moving to Play. |
+
+### Releasing a new APK
+
+1. Build it in the AfterWord repo: `npx eas-cli@latest build -p android --profile release-apk`.
+2. Rename the APK to `AfterWord.apk` (the download link depends on this name).
+3. GitHub → Releases → Draft a new release → tag `vX.Y.Z` → attach `AfterWord.apk` → Publish.
+4. If the release has native changes, set `latestVersion` and `latestVersionCode` here, then commit and push.
