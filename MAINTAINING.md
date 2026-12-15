@@ -124,7 +124,7 @@ A rollback restores code, **not data**. See §5.
 - **Never lose the signing key** (§1 step 3).
   - Without it, no future APK installs over the old one, and users would have to uninstall, which deletes their notes.
   - Always build from the same EAS account and project.
-- **Never change `android.package`** (`com.saisumakar.AfterWord`). Android treats a new package as a different app.
+- **Never change `android.package`** (`app.afterword`). Android treats a new package as a different app.
 - **Database migrations are one-way.**
   - They run on the user's phone at launch.
   - Rolling back an update restores old code, not the old database. Old code must still work with a migrated database.
