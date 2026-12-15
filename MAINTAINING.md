@@ -95,7 +95,7 @@ A rollback restores code, **not data**. See §5.
 ## 4. Native change: new APK
 
 1. **Batch native changes.** Every APK release asks every user to reinstall. Prefer modules already in the app:
-   - `expo-notifications`, `expo-quick-actions`, `expo-speech-recognition`
+   - `expo-notifications`, `expo-speech-recognition`
    - `expo-share-intent`, `expo-application`
    - camera, audio, images, files, SQLite, haptics, sharing
 2. **Raise the version:** bump `"version"` in `app.json` (`1.0.0` → `1.1.0`). EAS raises the version code by itself. Run the checks and commit.
