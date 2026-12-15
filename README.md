@@ -32,9 +32,7 @@ no app update needed.
 | `latestVersionCode` | The new APK's version code (EAS build page, or `npx eas-cli@latest build:version:get -p android`). Apps with a lower code are prompted to update. `0` prompts nobody. |
 | `downloadUrl` | Where "Download" goes. Point it at the Play Store page after moving to Play. |
 
-### Releasing a new APK
+### Releasing
 
-1. Build it in the AfterWord repo: `npx eas-cli@latest build -p android --profile release-apk`.
-2. Rename the APK to `AfterWord.apk` (the download link depends on this name).
-3. GitHub → Releases → Draft a new release → tag `vX.Y.Z` → attach `AfterWord.apk` → Publish.
-4. If the release has native changes, set `latestVersion` and `latestVersionCode` here, then commit and push.
+See [MAINTAINING.md](MAINTAINING.md): the first release, over-the-air updates, new APKs, and the
+rules that keep users' notes safe.
