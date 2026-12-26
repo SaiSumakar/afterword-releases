@@ -4,8 +4,7 @@ A free, offline reading journal for Android. Save thoughts, quotes, photos of pa
 from the books you read, and find them again in seconds. Your notes are stored on your phone. No
 account, no server.
 
-**[Website and screenshots](https://afterword-app.pages.dev)** |
-**[Source code](https://github.com/SaiSumakar/AfterWord)**
+**[Website and screenshots](https://afterword-app.pages.dev)**
 
 ## Download
 
