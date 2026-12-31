@@ -1,4 +1,4 @@
-# AfterWord
+# AfterWord: Reading Journal
 
 AfterWord is a reading journal. Keep track of your books, catch a thought or a quote while you read, and find it again in seconds. Your notes are stored on your phone. No account, no server.
 
