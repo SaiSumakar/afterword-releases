@@ -1,8 +1,6 @@
-# AfterWord
+# AfterWord: Reading Journal
 
-A free, offline reading journal for Android. Save thoughts, quotes, photos of pages and voice notes
-from the books you read, and find them again in seconds. Your notes are stored on your phone. No
-account, no server.
+AfterWord is a reading journal. Keep track of your books, catch a thought or a quote while you read, and find it again in seconds. Your notes are stored on your phone. No account, no server.
 
 **[Website and screenshots](https://afterword-app.pages.dev)**
 
@@ -24,20 +22,3 @@ Updating: install the new APK over the old one. Your notes are kept. Exporting a
 In the app: Settings → Send feedback.
 
 ---
-
-## For the maintainer
-
-`app-config.json` is read by every installed app. Changes reach users within about 5 minutes, with
-no app update needed.
-
-| Field | What it does |
-|---|---|
-| `feedbackEmail` | Where "Send feedback" emails go. |
-| `latestVersion` | Shown in the "new version available" prompt, e.g. `"1.1.0"`. |
-| `latestVersionCode` | The new APK's version code (EAS build page, or `npx eas-cli@latest build:version:get -p android`). Apps with a lower code are prompted to update. `0` prompts nobody. |
-| `downloadUrl` | Where "Download" goes. Point it at the Play Store page after moving to Play. |
-
-### Releasing
-
-See [MAINTAINING.md](MAINTAINING.md): the first release, over-the-air updates, new APKs, and the
-rules that keep users' notes safe.
